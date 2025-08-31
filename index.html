@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fun Kids Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>What Comes Before and After?</h1>
+
+      <!-- Game Mode Selection -->
+      <div id="menu">
+        <p>Choose a game:</p>
+        <button onclick="startGame('letters')">Alphabets</button>
+        <button onclick="startGame('numbers')">Numbers</button>
+      </div>
+
+      <!-- Quiz Area -->
+      <div id="quiz" style="display: none">
+        <div id="question">Loading...</div>
+        <input type="text" id="answer" placeholder="Type here" />
+        <br />
+        <button onclick="checkAnswer()">Submit</button>
+        <div id="score">Score: 0</div>
+        <br />
+        <button onclick="goBack()">🔙 Back to Menu</button>
+      </div>
+    </div>
+
+    <!-- Custom Popup -->
+    <div id="popup" class="popup">
+      <div class="popup-content">
+        <span id="popup-emoji">😊</span>
+        <p id="popup-message"></p>
+        <button onclick="closePopup()">OK</button>
+      </div>
+    </div>
+
+    <!-- Sounds -->
+    <audio
+      id="sound-correct"
+      src="./applause-383901.mp3"
+      preload="auto"
+    ></audio>
+    <audio id="sound-wrong" src="./buzzerwav-14908.mp3" preload="auto"></audio>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 - Created by Witty Web Works - All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
